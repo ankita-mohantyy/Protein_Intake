@@ -1,0 +1,40 @@
+.header {
+  background: linear-gradient(135deg, #FFD700 0%, #FFC700 100%);
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: 900;
+  color: #333;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 14px;
+  color: #555;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 15px;
+  }
+
+  .logo {
+    font-size: 36px;
+    letter-spacing: 1px;
+  }
+
+  .tagline {
+    font-size: 12px;
+  }
+}
